@@ -1,2 +1,3 @@
 Welcome to the Chess-Boxing wiki!
-![](/images/About_Page.png)
+
+[[https://github.com/Da-Chess-Boxers/Chess-Boxing/Chess-Boxing.wiki/images/About Page.png]]
